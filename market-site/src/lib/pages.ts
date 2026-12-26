@@ -6,39 +6,39 @@ import type { SeoMeta } from "./site";
  */
 export const PAGE_SEO = {
   home: {
-    title: "Job Search Assistant — Local-first job search command center",
+    title: "Jobs Ops — Local-first job search command center",
     description:
       "Local-first desktop app with multi-provider AI support (Claude Code or OpenAI Codex) for a workspace folder you own — discover, rank, prepare applications, and track outcomes on files you keep.",
     path: "/",
   },
   features: {
-    title: "Features — Job Search Assistant",
+    title: "Features — Jobs Ops",
     description:
       "Discover jobs, rank matches, prepare documents in Studio, track your pipeline, prep interviews, and supervise multi-provider AI runs — local-first on macOS.",
     path: "/features",
   },
   benchmarks: {
-    title: "ATS Benchmarks & Methodology — Job Search Assistant",
+    title: "ATS Benchmarks & Methodology — Jobs Ops",
     description:
-      "How Job Search Assistant plans to test resume readability, evidence-backed matching, truthful tailoring and recruiter outcomes. No unverified ATS pass-rate claims.",
+      "How Jobs Ops plans to test resume readability, evidence-backed matching, truthful tailoring and recruiter outcomes. No unverified ATS pass-rate claims.",
     path: "/benchmarks",
   },
   compare: {
-    title: "Job Search App Comparison — Job Search Assistant",
+    title: "Job Search App Comparison — Jobs Ops",
     description:
-      "Compare published features of Job Search Assistant, Ronin, Finds You Jobs and JobSifter. Transparent sourcing, honest product scope and no fabricated claims.",
+      "Compare published features of Jobs Ops, Ronin, Finds You Jobs and JobSifter. Transparent sourcing, honest product scope and no fabricated claims.",
     path: "/compare",
   },
   faq: {
-    title: "FAQs — Job Search Assistant",
+    title: "FAQs — Jobs Ops",
     description:
       "Find clear answers about cost, AI provider setup, resume and ATS claims, privacy, application submission and supported desktop platforms.",
     path: "/faq",
   },
   download: {
-    title: "Download — Job Search Assistant",
+    title: "Download — Jobs Ops",
     description:
-      "Download Job Search Assistant v0.1.5 for macOS Apple Silicon. Ad-hoc signed, not notarized. Assisted updates via Settings. Intel and Windows: build from source.",
+      "Build Jobs Ops from source for macOS. The repository includes setup instructions and has no packaged installer.",
     path: "/download",
   },
 } satisfies Record<string, SeoMeta>;

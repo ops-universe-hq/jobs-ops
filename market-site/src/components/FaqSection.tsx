@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export const FAQ_ITEMS = [
   {
-    question: "Is Job Search Assistant free?",
+    question: "Is Jobs Ops free?",
     answer: "The source code is available under the MIT license. The desktop app does not charge a subscription, but optional external AI providers may require a paid plan or usage credits. Review your provider's terms and costs before running workflows.",
   },
   {
@@ -31,7 +31,7 @@ export const FAQ_ITEMS = [
   },
   {
     question: "Does it work on macOS, Windows and Linux?",
-    answer: "macOS Apple Silicon is the only platform with a published desktop package. It is ad-hoc signed and not notarized. Updates are assisted: Settings can check GitHub Releases and download a verified zip; you quit and replace the app yourself (no silent install). First launch may need right-click → Open. Do not disable Gatekeeper. Intel Mac and Windows are build-from-source. Linux is not a desktop release target.",
+    answer: "Build Jobs Ops from source for macOS. The repository includes setup instructions and has no packaged installer.",
   },
   {
     question: "Do I need programming knowledge to get started?",

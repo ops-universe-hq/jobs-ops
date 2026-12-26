@@ -1,13 +1,5 @@
 import { Link } from "react-router-dom";
 import { AppChrome } from "../../components/AppChrome";
-import {
-  PLATFORM_DOWNLOADS,
-  RELEASE_TAG,
-  RELEASE_TAG_URL,
-  RELEASE_VERSION,
-  RELEASES_PAGE,
-  releaseAssetUrl,
-} from "../../lib/releases";
 import { GITHUB_REPO } from "../../lib/site";
 
 function Pager({
@@ -44,7 +36,7 @@ export function DocsOverview() {
         <div className="docs-hero-copy">
           <h1>Overview</h1>
           <p className="lede">
-            Job Search Assistant is the local-first desktop shell for your{" "}
+            Jobs Ops is the local-first desktop shell for your{" "}
             local workspace folder. Discover, rank, prepare, and track with{" "}
             <strong>multi-provider AI support</strong> — Claude Code or OpenAI Codex — on files you own.
           </p>
@@ -53,7 +45,7 @@ export function DocsOverview() {
               Quickstart →
             </Link>
             <Link className="text-link" to="/download">
-              Download {RELEASE_TAG} →
+              Get Jobs Ops →
             </Link>
           </div>
         </div>
@@ -72,7 +64,7 @@ export function DocsOverview() {
         <div className="docs-card-grid">
           <Link className="docs-card" to="/docs/install">
             <strong>Install</strong>
-            <span>Download v{RELEASE_VERSION} for Apple Silicon, or build Intel/Windows from source.</span>
+            <span>Build the desktop app from source.</span>
           </Link>
           <Link className="docs-card" to="/docs/providers">
             <strong>AI Providers</strong>
@@ -95,8 +87,7 @@ export function DocsOverview() {
             Apple Silicon, with provider badges in Agent Activity.
           </li>
           <li>
-            <strong>Platform packages</strong> — GitHub Release {RELEASE_TAG} ships a native Apple Silicon
-            zip; Intel Mac and Windows remain build-from-source until those hosts produce installers.
+            <strong>Source build</strong> — follow the macOS setup guide.
           </li>
           <li>
             <strong>Full workflow catalog</strong> — all 14 workflows from Automations, with Codex
@@ -129,14 +120,7 @@ export function DocsQuickstart() {
         <ol className="docs-steps">
           <li>
             <div>
-              <strong>Download the app</strong>
-              Grab the {RELEASE_TAG} Apple Silicon package from{" "}
-              <Link to="/download">Download</Link> (or{" "}
-              <a href={RELEASES_PAGE} rel="noopener">
-                GitHub Releases
-              </a>
-              ). First launch may need right-click → Open.
-            </div>
+              <strong>Build the app</strong> Follow the <Link to="/docs/install">installation guide</Link>.</div>
           </li>
           <li>
             <div>
@@ -192,52 +176,7 @@ export function DocsInstall() {
       <article className="docs-article">
         <h1>Install</h1>
         <p className="lede">
-          Download {RELEASE_TAG} for Apple Silicon, or build Intel/Windows (and Apple Silicon) from source.
-        </p>
-
-        <h2>Download packages — Apple Silicon ({RELEASE_TAG})</h2>
-        <p>
-          Prebuilt packages ship on{" "}
-          <a href={RELEASE_TAG_URL} rel="noopener">
-            GitHub Releases
-          </a>
-          . Unsigned macOS builds may need <strong>right-click → Open</strong> the first time.
-        </p>
-        <div className="docs-table-wrap">
-          <table className="docs-table">
-            <thead>
-              <tr>
-                <th>Platform</th>
-                <th>Package</th>
-                <th>Notes</th>
-              </tr>
-            </thead>
-            <tbody>
-              {PLATFORM_DOWNLOADS.map((platform) => (
-                <tr key={platform.id}>
-                  <td>
-                    <strong>{platform.title}</strong>
-                    <br />
-                    <span>{platform.subtitle}</span>
-                  </td>
-                  <td>
-                    {platform.kind === "native" && platform.asset ? (
-                      <a href={releaseAssetUrl(platform.asset)} rel="noopener">
-                        {platform.asset}
-                      </a>
-                    ) : (
-                      <Link to={platform.docsPath ?? "/docs/install"}>Build from source (no native installer)</Link>
-                    )}
-                  </td>
-                  <td>{platform.note ?? platform.badge}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p>
-          Prefer the UI cards? Open the <Link to="/download">Download</Link> page. Full install walkthrough
-          also lives in the repository <code>docs/installation.md</code>.
+          Build Jobs Ops from source using the <a href={GITHUB_REPO + "/blob/main/docs/installation.md"}>installation guide</a>.
         </p>
 
         <h2>What you need on the Mac</h2>
@@ -478,25 +417,7 @@ export function DocsProviders() {
         </div>
 
         <div className="docs-callout">
-          <strong>Platform note.</strong> The published native zip is Apple Silicon only (ad-hoc signed, not
-          notarized). Intel Mac and Windows are build-from-source until native installers are smoke-verified.
-          They are not offered as downloadable installers.
-        </div>
-      </article>
-      <Pager
-        prev={{ to: "/docs/first-run", label: "First run" }}
-        next={{ to: "/docs/discover", label: "Discover & rank" }}
-      />
-    </>
-  );
-}
-
-export function DocsDiscover() {
-  return (
-    <>
-      <article className="docs-article">
-        <h1>Discover &amp; rank</h1>
-        <p className="lede">Find new roles, dedupe them locally, compare matches, then score what fits.</p>
+          <strong>Platform note.</strong> Use the source build for macOS.</p>
         <h2>Discover jobs</h2>
         <p>
           Run <strong>Discover jobs</strong> (<code>/scrape</code>) from Workflows, Jobs, or the Dashboard.

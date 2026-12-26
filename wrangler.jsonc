@@ -1,0 +1,7 @@
+{
+  "name":"jobs-ops",
+  "compatibility_date":"2026-12-10",
+  "workers_dev":true,
+  "assets":{"directory":"./market-site/dist"},
+  "routes":[{"pattern":"jobs-ops.ankit-parekh.dev","custom_domain":true}]
+}

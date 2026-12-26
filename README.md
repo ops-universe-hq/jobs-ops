@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="./docs/installation.md"><strong>Build from source</strong></a> ·
-  <a href="https://job-search-assistant.rebound-ops.org/"><strong>Explore the website</strong></a> ·
+  <a href="https://jobs-ops.ankit-parekh.dev/"><strong>Explore the website</strong></a> ·
   <a href="./docs/getting-started.md"><strong>Get started</strong></a> ·
   <a href="https://github.com/jobs-universe/job-search-assistant/discussions"><strong>Join the discussion</strong></a>
 </p>
@@ -375,6 +375,6 @@ Jobzuu / Job Search Assistant is an **independent** local-first desktop product.
 ### Maintainer
 
 - GitHub: [@AnkitParekh007](https://github.com/AnkitParekh007)
-- Product site: https://job-search-assistant.rebound-ops.org/
+- Product site: https://jobs-ops.ankit-parekh.dev/
 
 Support channels: [SUPPORT.md](./SUPPORT.md)

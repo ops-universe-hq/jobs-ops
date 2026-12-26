@@ -11,7 +11,7 @@ type Props = {
 
 export function SiteHeader({
   active,
-  primaryCta = { to: "/download", label: "Download" },
+  primaryCta = { to: "/download", label: "Get started" },
   ghostCta,
 }: Props) {
   const { theme, toggle } = useTheme();
@@ -32,7 +32,7 @@ export function SiteHeader({
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
       <div className="nav-inner">
-        <Link className="brand" to="/" aria-label="Job Search Assistant home">
+        <Link className="brand" to="/" aria-label="Jobs Ops home">
           <BrandLockup />
         </Link>
         <nav className={`nav-links${menuOpen ? " is-open" : ""}`} aria-label="Primary">

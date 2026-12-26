@@ -52,7 +52,7 @@ export function FeaturesPage() {
       <SiteHeader
         active="features"
         ghostCta={{ to: "/", label: "About" }}
-        primaryCta={{ to: "/download", label: "Download" }}
+        primaryCta={{ to: "/download", label: "Get started" }}
       />
       <main>
         <section className="band band-hero page-hero">
@@ -157,7 +157,7 @@ export function FeaturesPage() {
               </p>
               <div className="cta-row">
                 <Link className="btn btn-primary btn-lg" to="/download">
-                  Download for Apple Silicon
+                  Get Jobs Ops
                 </Link>
               </div>
             </div>

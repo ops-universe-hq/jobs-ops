@@ -2,7 +2,7 @@
 
 Vite + React + React Router, deployed to GitHub Pages at:
 
-`https://job-search-assistant.rebound-ops.org/`
+`https://jobs-ops.ankit-parekh.dev/`
 
 ## Clean routes
 

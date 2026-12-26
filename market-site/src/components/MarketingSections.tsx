@@ -65,7 +65,7 @@ export function ApproachSection() {
           <p>Hands-off tools may prioritize volume. Every candidate should still understand what personal information gets sent and when.</p>
         </article>
         <article className="approach-card approach-card--featured reveal reveal-delay-2">
-          <span className="approach-label mono">Job Search Assistant</span>
+          <span className="approach-label mono">Jobs Ops</span>
           <h3>Prepare with AI. Apply on purpose.</h3>
           <p>See the steps, inspect the output, approve sensitive actions and decide when a real application is submitted.</p>
         </article>

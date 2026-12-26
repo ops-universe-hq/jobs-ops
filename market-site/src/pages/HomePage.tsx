@@ -53,13 +53,13 @@ export function HomePage() {
               One shortlist. <em>Your call.</em>
             </h1>
             <p className="lede load-in" style={{ ["--d" as string]: 2 }}>
-              Job Search Assistant brings job discovery, fit assessment, application drafts and
+              Jobs Ops brings job discovery, fit assessment, application drafts and
               tracking into one desktop workspace. Configure a supported AI provider for advanced workflows,
               keep your files local, and stay in charge of what you submit.
             </p>
             <div className="cta-row load-in" style={{ ["--d" as string]: 3 }}>
               <Link className="btn btn-primary btn-lg" to="/download">
-                Download for Apple Silicon
+                Get Jobs Ops
               </Link>
               <Link className="text-link" to="/docs">
                 Read the docs
@@ -193,7 +193,7 @@ export function HomePage() {
           </p>
           <div className="cta-row">
             <Link className="btn btn-primary btn-lg" to="/download">
-              Download for Apple Silicon
+              Get Jobs Ops
             </Link>
             <Link className="btn btn-ghost btn-lg" to="/features">
               Browse features

@@ -88,12 +88,12 @@ export function ComparePage() {
           <div className="table-wrap reveal">
             <table className="data-table competitor-table">
               <caption className="sr-only">
-                Publicly described features of Job Search Assistant, Ronin, Finds You Jobs and JobSifter
+                Publicly described features of Jobs Ops, Ronin, Finds You Jobs and JobSifter
               </caption>
               <thead>
                 <tr>
                   <th scope="col">Criterion</th>
-                  <th scope="col">Job Search Assistant</th>
+                  <th scope="col">Jobs Ops</th>
                   <th scope="col">Ronin</th>
                   <th scope="col">Finds You Jobs</th>
                   <th scope="col">JobSifter</th>
