@@ -417,7 +417,23 @@ export function DocsProviders() {
         </div>
 
         <div className="docs-callout">
-          <strong>Platform note.</strong> Use the source build for macOS.</p>
+          <strong>Platform note.</strong> Use the source build for macOS.
+        </div>
+      </article>
+      <Pager
+        prev={{ to: "/docs/first-run", label: "First run" }}
+        next={{ to: "/docs/discover", label: "Discover & rank" }}
+      />
+    </>
+  );
+}
+
+export function DocsDiscover() {
+  return (
+    <>
+      <article className="docs-article">
+        <h1>Discover &amp; rank</h1>
+        <p className="lede">Find new roles, dedupe them locally, compare matches, then score what fits.</p>
         <h2>Discover jobs</h2>
         <p>
           Run <strong>Discover jobs</strong> (<code>/scrape</code>) from Workflows, Jobs, or the Dashboard.
