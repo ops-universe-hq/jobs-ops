@@ -1,0 +1,9 @@
+Job Search Assistant
+Copyright (c) 2026 Ankit Parekh
+
+This product is an independent local-first desktop application. Workspace
+files live in a folder you choose on your machine; the app does not vendor
+or require a third-party org checkout at runtime.
+
+Third-party package licenses (npm, crates.io) remain under their respective terms.
+See THIRD-PARTY.md for a high-level inventory.

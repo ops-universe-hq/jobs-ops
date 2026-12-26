@@ -1,0 +1,33 @@
+# Support
+
+## Documentation
+
+Start here:
+
+- [Getting started](./docs/getting-started.md)
+- [Installation](./docs/installation.md)
+- [Troubleshooting](./docs/troubleshooting.md)
+- [FAQ](./docs/faq.md)
+- Website docs: https://job-search-assistant.rebound-ops.org/docs
+
+## Bugs
+
+Open a GitHub Issue with the **Bug report** form. Include macOS version, CPU architecture, app version (`0.1.1` / commit), sanitized logs, and reproduction steps.
+
+**Never** post credentials, full resumes, private employer correspondence, or tracker rows with personal data.
+
+## Questions
+
+Use GitHub Issues with a clear question title, or GitHub Discussions once enabled by the maintainer (see `docs/discussions-setup.md`).
+
+## Feature requests
+
+Use the **Feature request** form. Explain the problem before the solution.
+
+## Security
+
+See [SECURITY.md](./SECURITY.md) — do not file public issues for vulnerabilities.
+
+## Scope
+
+File bugs and questions for this desktop app (UI, providers, workspace scaffolding, packaging) in this repository.
