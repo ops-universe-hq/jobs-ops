@@ -13,14 +13,14 @@
   <a href="./docs/installation.md"><strong>Build from source</strong></a> ·
   <a href="https://jobs-ops.ankit-parekh.dev/"><strong>Explore the website</strong></a> ·
   <a href="./docs/getting-started.md"><strong>Get started</strong></a> ·
-  <a href="https://github.com/jobs-universe/job-search-assistant/discussions"><strong>Join the discussion</strong></a>
+  <a href="https://github.com/ops-universe-hq/jobs-ops/issues"><strong>Report an issue</strong></a>
 </p>
 
 <p align="center">
   <a href="./LICENSE"><img alt="MIT licensed" src="https://img.shields.io/badge/license-MIT-AD9CFF?style=flat-square" /></a>
   <a href="./apps/macos-apple-silicon/"><img alt="macOS Apple Silicon" src="https://img.shields.io/badge/platform-macOS%20arm64-17233A?style=flat-square&logo=apple&logoColor=white" /></a>
-  <a href="https://github.com/jobs-universe/job-search-assistant/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/jobs-universe/job-search-assistant/actions/workflows/ci.yml/badge.svg" /></a>
-  <a href="https://github.com/jobs-universe/job-search-assistant/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/jobs-universe/job-search-assistant?style=flat-square&color=6B78D5" /></a>
+  <a href="https://github.com/ops-universe-hq/jobs-ops/actions/workflows/pages.yml"><img alt="Website deploy status" src="https://github.com/ops-universe-hq/jobs-ops/actions/workflows/pages.yml/badge.svg" /></a>
+  <a href="https://github.com/ops-universe-hq/jobs-ops/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ops-universe-hq/jobs-ops?style=flat-square&color=6B78D5" /></a>
 </p>
 
 ---
@@ -127,7 +127,7 @@ Deep dive: [Architecture](./docs/architecture.md) · [App architecture](./apps/m
 
 ## Quick start (build from source)
 
-**Download:** [GitHub Release `v0.1.5`](https://github.com/jobs-universe/job-search-assistant/releases/tag/v0.1.5) (`Job-Search-Assistant-0.1.5-macos-arm64.zip`, ad-hoc signed, not notarized — right-click → Open). Intel Mac and Windows: **build from source** (no native installer published).
+**Download:** no prebuilt app is published on [GitHub Releases](https://github.com/ops-universe-hq/jobs-ops/releases) for this repo yet, so **build from source** on every platform for now.
 
 ### Prerequisites
 
@@ -146,8 +146,8 @@ Optional: BasicTeX + LuaLaTeX/XeLaTeX (PDF compile), poppler/`pdftotext` (ATS te
 
 ```bash
 # 1) This repository
-git clone https://github.com/jobs-universe/job-search-assistant.git
-cd job-search-assistant/apps/macos-apple-silicon
+git clone https://github.com/ops-universe-hq/jobs-ops.git
+cd jobs-ops/apps/macos-apple-silicon
 
 # 2) Install & verify
 npm install
@@ -286,10 +286,10 @@ Help wanted in concrete areas:
 
 Starter ideas: [contributor backlog](./docs/contributor-backlog.md) · [CONTRIBUTING.md](./CONTRIBUTING.md)
 
-- Bugs → [GitHub Issues](https://github.com/jobs-universe/job-search-assistant/issues) (use the bug form)  
+- Bugs → [GitHub Issues](https://github.com/ops-universe-hq/jobs-ops/issues) (use the bug form)  
 - Features → Feature request form  
 - Security → [SECURITY.md](./SECURITY.md) (do not file public issues for vulnerabilities)  
-- Discussions → [Join the community conversation](https://github.com/jobs-universe/job-search-assistant/discussions)
+- Questions → [Open an issue](https://github.com/ops-universe-hq/jobs-ops/issues)
 
 Roadmap: [docs/roadmap.md](./docs/roadmap.md)
 
@@ -343,7 +343,7 @@ No. It prepares documents and tracks status. You submit applications yourself.
 Not for offline tracking and profile work. AI workflows need a configured provider (Claude Code, Codex, OpenAI API, Gemini, or Ollama — capability varies; see the [provider matrix](./docs/providers/01-provider-capability-matrix.md)). Some connector workflows (Gmail / Notion) still require Claude Code. Provider usage is not free by default.
 
 **Is there a downloadable installer?**  
-Yes for **macOS Apple Silicon**: GitHub Release [`v0.1.5`](https://github.com/jobs-universe/job-search-assistant/releases/tag/v0.1.5) ships `Job-Search-Assistant-0.1.5-macos-arm64.zip` (ad-hoc signed `.app`, not notarized — right-click → Open on first launch). Settings can check for updates and download a verified zip; you replace the app yourself. No `.dmg`. Intel Mac and Windows: build from source.
+Not yet in this repo. No prebuilt app is published on [GitHub Releases](https://github.com/ops-universe-hq/jobs-ops/releases) yet, so build from source for now.
 
 **Can I use Ollama / a local model?**  
 Yes, for workflows the provider matrix marks as supported. Ollama stays on your machine unless you point it at a remote endpoint. Offline tracking still needs no provider.
