@@ -5,8 +5,8 @@ Thanks for helping improve **Job Search Assistant**. Please read this before ope
 ## Local development (primary client)
 
 ```bash
-git clone https://github.com/AnkitParekh007/job-search-assistant.git
-cd job-search-assistant/apps/macos-apple-silicon
+git clone https://github.com/ops-universe-hq/jobs-ops.git
+cd jobs-ops/apps/macos-apple-silicon
 npm install
 npm test
 (cd src-tauri && cargo test)
